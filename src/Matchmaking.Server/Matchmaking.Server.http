@@ -1,6 +1,0 @@
-@Matchmaking.Server_HostAddress = http://localhost:5253
-
-GET {{Matchmaking.Server_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
